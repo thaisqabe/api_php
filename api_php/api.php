@@ -1,6 +1,6 @@
 <?php
 
-    header("Content-Type: aplication/json");
+    header("Content-Type: application/json");
 
     $metodo = $_SERVER["REQUEST_METHOD"];
 
@@ -8,11 +8,11 @@
 
     switch ($metodo) {
         case 'GET':
-            echo "ações de get";
+            echo " ações de get";
             break;
         
         case 'POST':
-            echo "ações de post";
+            echo " ações de post";
             break;
         default:
         echo "método não encontrado";
